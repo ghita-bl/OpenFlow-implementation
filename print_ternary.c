@@ -12,13 +12,9 @@ void print_ternary(uint32_t mask, uint32_t entry){
         } else {
             putchar(bit_entry ?  '1' : '0') ;
 
-        }
-        putchar('\n');
-
-
+        }    
     }
-
-
+    putchar('\n');
 }
 
 int main(void){
@@ -33,7 +29,7 @@ int main(void){
         };
         for (size_t i=0;i < sizeof(tests)/sizeof(tests[0]);i++){
             printf("value=0x%02X mask=0x%02X -> ", tests[i].value,tests[i].mask);
-            printf_ternary(tests[i].mask, tests[i].value);
+            print_ternary(tests[i].mask, tests[i].value);
         }
         return 0 ;
 
